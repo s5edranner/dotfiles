@@ -2,8 +2,7 @@
   "layer": "top",
   "height": 35,
   "output": "HDMI-A-1",
-  "width": 1920,
-  
+  "width": 2560,
   "modules-left": [
     "clock#date",
     "clock",
@@ -17,7 +16,6 @@
     "hyprland/language",
     "pulseaudio"
   ],
-
   "clock": {
     "tooltip": false
   },
@@ -30,10 +28,16 @@
     "format": "{}",
     "tooltip": false
   },
-  "pulseaudio": {  
+  "pulseaudio": {
     "format": "{icon} {volume}%",
     "format-muted": "",
-    "format-icons": {"default": ["",""," "]},
+    "format-icons": {
+      "default": [
+        "",
+        "",
+        " "
+      ]
+    },
     "on-click": "pavucontrol",
     "tooltip": true
   },
