@@ -9,3 +9,4 @@ alias rain='~/.rain/build/terminal-rain'
 alias vim='nvim'
 alias cfish='nvim ~/.config/fish/config.fish'
 alias :q='exit'
+alias magicallyfixeverything="reboot"
