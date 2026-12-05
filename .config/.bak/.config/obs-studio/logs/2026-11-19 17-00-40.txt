@@ -1,0 +1,535 @@
+17:00:40.864: Platform: Wayland
+17:00:40.864: CPU Name: Intel(R) Core(TM) i5-7600K CPU @ 3.80GHz
+17:00:40.864: CPU Speed: 3999.858MHz
+17:00:40.864: Physical Cores: 4, Logical Cores: 4
+17:00:40.864: Physical Memory: 15937MB Total, 7188MB Free
+17:00:40.864: Kernel Version: Linux 7.3.4-arch1-2
+17:00:40.864: Distribution: "Arch Linux" Unknown
+17:00:40.864: Desktop Environment: Hyprland (Hyprland)
+17:00:40.864: Session Type: wayland
+17:00:40.866: Current Date/Time: 2026-11-19, 05:00:40 PM
+17:00:40.866: Browser Hardware Acceleration: true
+17:00:40.866: Qt Version: 6.12.0 (runtime), 6.12.0 (compiled)
+17:00:40.866: Portable mode: false
+17:00:40.903: OBS 33.0.1 (linux)
+17:00:40.903: ---------------------------------
+17:00:40.904: ---------------------------------
+17:00:40.904: audio settings reset:
+17:00:40.904: 	samples per sec: 48000
+17:00:40.904: 	speakers:        2
+17:00:40.904: 	max buffering:   960 milliseconds
+17:00:40.904: 	buffering type:  dynamically increasing
+17:00:40.905: ---------------------------------
+17:00:40.905: Initializing OpenGL...
+17:00:40.905: Using EGL/Wayland
+17:00:40.953: Initialized EGL 1.5
+17:00:40.980: Loading up OpenGL on adapter NVIDIA Corporation NVIDIA GeForce GTX 1070 Ti/PCIe/SSE2
+17:00:40.980: OpenGL loaded successfully, version 3.3.0 NVIDIA 580.196.07, shading language 3.30 NVIDIA via Cg compiler
+17:00:41.110: ---------------------------------
+17:00:41.110: video settings reset:
+17:00:41.110: 	base resolution:   1920x1080
+17:00:41.110: 	output resolution: 1280x720
+17:00:41.110: 	downscale filter:  Bicubic
+17:00:41.110: 	fps:               30/1
+17:00:41.110: 	format:            NV12
+17:00:41.110: 	YUV mode:          Rec. 709/Partial
+17:00:41.110: NV12 texture support enabled
+17:00:41.110: P010 texture support not available
+17:00:41.110: Audio monitoring device:
+17:00:41.110: 	name: Default
+17:00:41.110: 	id: default
+17:00:41.124: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+17:00:41.124: Failed to initialize module 'decklink.so'
+17:00:41.127: Failed to load 'en-US' text for module: 'decklink-captions.so'
+17:00:41.129: Failed to load 'en-US' text for module: 'decklink-output-ui.so'
+17:00:41.280: [pipewire] Available capture sources:
+17:00:41.280: [pipewire]     - Monitor source
+17:00:41.280: [pipewire]     - Window source
+17:00:41.287: v4l2loopback not installed, virtual camera not registered
+17:00:41.312: [obs-browser]: Version 2.27.5
+17:00:41.312: [obs-browser]: CEF Version 156.0.8078.93 (runtime), 154.0.34+g14c5a08+chromium-154.0.8037.154 (compiled)
+17:00:41.312: [obs-browser]: Blacklisted driver detected, disabling browser source hardware acceleration.
+17:00:41.341: LIBVA_DRIVER_NAME variable is set, this could prevent FFmpeg VAAPI from working correctly
+17:00:41.341: VAAPI: Failed to initialize display in vaapi_device_h264_supported
+17:00:41.341: FFmpeg VAAPI H264 encoding not supported
+17:00:41.342: VAAPI: Failed to initialize display in vaapi_device_av1_supported
+17:00:41.342: FFmpeg VAAPI AV1 encoding not supported
+17:00:41.342: VAAPI: Failed to initialize display in vaapi_device_hevc_supported
+17:00:41.342: FFmpeg VAAPI HEVC encoding not supported
+17:00:41.462: [NVENC] Test process failed: outdated_driver
+17:00:41.462: NVENC not supported
+17:00:41.462: Failed to initialize module 'obs-nvenc.so'
+17:00:41.475: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.7.6 | RPC Version: 1)
+17:00:41.475: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.12.0 | Qt version (run-time): 6.12.0
+17:00:41.475: [obs-websocket] [obs_module_load] Linked ASIO Version: 103802
+17:00:41.475: [obs-websocket] [Config::Load] Existing configuration not found, using defaults.
+17:00:41.475: [obs-websocket] [Config::Load] (FirstLoad) Generating new server password.
+17:00:41.481: [obs-websocket] [obs_module_load] Module loaded.
+17:00:41.485: ---------------------------------
+17:00:41.485: ---------------------------------
+17:00:41.485:   Loaded Modules:
+17:00:41.485:     text-freetype2.so
+17:00:41.485:     rtmp-services.so
+17:00:41.485:     obs-x264.so
+17:00:41.485:     obs-websocket.so
+17:00:41.485:     obs-webrtc.so
+17:00:41.485:     obs-vst.so
+17:00:41.485:     obs-transitions.so
+17:00:41.485:     obs-qsv11.so
+17:00:41.485:     obs-outputs.so
+17:00:41.485:     obs-libfdk.so
+17:00:41.485:     obs-filters.so
+17:00:41.485:     obs-ffmpeg.so
+17:00:41.485:     obs-browser.so
+17:00:41.485:     linux-v4l2.so
+17:00:41.485:     linux-pulseaudio.so
+17:00:41.485:     linux-pipewire.so
+17:00:41.485:     linux-jack.so
+17:00:41.485:     linux-capture.so
+17:00:41.485:     linux-alsa.so
+17:00:41.485:     image-source.so
+17:00:41.485:     frontend-tools.so
+17:00:41.485:     decklink-output-ui.so
+17:00:41.485:     decklink-captions.so
+17:00:41.485: ---------------------------------
+17:00:41.485: ---------------------------------
+17:00:41.485: Available Encoders:
+17:00:41.485:   Video Encoders:
+17:00:41.485: 	- ffmpeg_svt_av1 (SVT-AV1)
+17:00:41.485: 	- ffmpeg_aom_av1 (AOM AV1)
+17:00:41.485: 	- obs_x264 (x264)
+17:00:41.485:   Audio Encoders:
+17:00:41.485: 	- ffmpeg_aac (FFmpeg AAC)
+17:00:41.485: 	- ffmpeg_opus (FFmpeg Opus)
+17:00:41.485: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16-bit))
+17:00:41.485: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24-bit))
+17:00:41.485: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32-bit float))
+17:00:41.485: 	- ffmpeg_alac (FFmpeg ALAC (24-bit))
+17:00:41.485: 	- ffmpeg_flac (FFmpeg FLAC (16-bit))
+17:00:41.485: 	- libfdk_aac (libfdk AAC)
+17:00:41.485: ==== Startup complete ===============================================
+17:00:41.488: No scene file found, creating default scene
+17:00:41.524: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")
+17:00:41.524: All scene data cleared
+17:00:41.524: ------------------------------------------------
+17:00:41.539: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+17:00:41.539: Deduplication logic is being applied to all monitored sources.
+17:00:41.539: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.11) 15.0.0'
+17:00:41.539: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+17:00:41.539: pulse-input: Started recording from 'alsa_output.pci-0000_00_1f.3.analog-stereo.monitor' (default)
+17:00:41.540: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.11) 15.0.0'
+17:00:41.540: pulse-input: Audio format: s24le, 48000 Hz, 1 channels
+17:00:41.540: pulse-input: Sample format s24le not supported by OBS,using float32le instead for recording
+17:00:41.540: pulse-input: Started recording from 'alsa_input.usb-Logitech_Yeti_Orb_2503GV5026H8-00.mono-fallback' (default)
+17:00:41.541: Switched to scene 'Scene'
+17:00:41.541: Created scene collection 'Untitled' (clean, Untitled.json)
+17:00:41.541: ------------------------------------------------
+17:00:41.552: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+17:00:41.552: Deduplication logic is being applied to all monitored sources.
+17:00:41.844: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064e9b80 but 0x0 is focused
+17:00:41.844: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064e9b80 but 0x0 is focused
+17:00:42.099: adding 42 milliseconds of audio buffering, total audio buffering is now 42 milliseconds (source: Desktop Audio)
+17:00:42.099: 
+17:00:43.650: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064e9b80 but 0x0 is focused
+17:00:44.702: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064e9b80 but 0x0 is focused
+17:00:44.811: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064e9b80 but 0x0 is focused
+17:00:47.338: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064e9b80 but 0x0 is focused
+17:00:47.493: 
+17:00:47.493: ==== Auto-config wizard testing commencing ======
+
+17:00:47.494: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064e9b80 but 0x0 is focused
+17:00:47.525: ---------------------------------
+17:00:47.525: video settings reset:
+17:00:47.525: 	base resolution:   1920x1080
+17:00:47.525: 	output resolution: 1920x1080
+17:00:47.525: 	downscale filter:  Bicubic
+17:00:47.525: 	fps:               30/1
+17:00:47.525: 	format:            NV12
+17:00:47.525: 	YUV mode:          Rec. 709/Partial
+17:00:47.525: NV12 texture support enabled
+17:00:47.525: P010 texture support not available
+17:00:47.525: Output 'null': Tried to use obs_output_set_media on an encoded output
+17:00:47.525: ---------------------------------
+17:00:47.525: [x264 encoder: 'test_x264'] preset: veryfast
+17:00:47.525: [x264 encoder: 'test_x264'] profile: high
+17:00:47.527: [x264 encoder: 'test_x264'] settings:
+17:00:47.527: 	rate_control: CRF
+17:00:47.527: 	bitrate:      0
+17:00:47.527: 	buffer size:  0
+17:00:47.527: 	crf:          20
+17:00:47.527: 	fps_num:      30
+17:00:47.527: 	fps_den:      1
+17:00:47.527: 	width:        1920
+17:00:47.527: 	height:       1080
+17:00:47.527: 	keyint:       250
+17:00:47.527: 
+17:00:47.534: ---------------------------------
+17:00:47.534: [FFmpeg aac encoder: 'test_aac'] bitrate: 32, channels: 2, channel_layout: stereo, track: 1
+17:00:47.534: 
+17:00:52.546: Output 'null': stopping
+17:00:52.546: Output 'null': Total frames output: 120
+17:00:52.546: Output 'null': Total drawn frames: 150
+17:00:52.603: Video stopped, number of skipped frames due to encoding lag: 14/143 (9.8%)
+17:00:52.729: ---------------------------------
+17:00:52.729: video settings reset:
+17:00:52.729: 	base resolution:   1920x1080
+17:00:52.729: 	output resolution: 1280x720
+17:00:52.729: 	downscale filter:  Bicubic
+17:00:52.729: 	fps:               60/1
+17:00:52.729: 	format:            NV12
+17:00:52.729: 	YUV mode:          Rec. 709/Partial
+17:00:52.729: NV12 texture support enabled
+17:00:52.729: P010 texture support not available
+17:00:52.729: Output 'null': Tried to use obs_output_set_media on an encoded output
+17:00:52.729: ---------------------------------
+17:00:52.729: [x264 encoder: 'test_x264'] preset: veryfast
+17:00:52.729: [x264 encoder: 'test_x264'] profile: high
+17:00:52.729: [x264 encoder: 'test_x264'] settings:
+17:00:52.729: 	rate_control: CRF
+17:00:52.729: 	bitrate:      0
+17:00:52.729: 	buffer size:  0
+17:00:52.729: 	crf:          20
+17:00:52.729: 	fps_num:      60
+17:00:52.729: 	fps_den:      1
+17:00:52.729: 	width:        1280
+17:00:52.729: 	height:       720
+17:00:52.729: 	keyint:       250
+17:00:52.729: 
+17:00:52.731: ---------------------------------
+17:00:52.731: [FFmpeg aac encoder: 'test_aac'] bitrate: 32, channels: 2, channel_layout: stereo, track: 1
+17:00:52.731: 
+17:00:57.732: Output 'null': stopping
+17:00:57.732: Output 'null': Total frames output: 277
+17:00:57.732: Output 'null': Total drawn frames: 300
+17:00:57.783: ---------------------------------
+17:00:57.783: video settings reset:
+17:00:57.783: 	base resolution:   1920x1080
+17:00:57.783: 	output resolution: 1280x720
+17:00:57.783: 	downscale filter:  Bicubic
+17:00:57.783: 	fps:               30/1
+17:00:57.783: 	format:            NV12
+17:00:57.783: 	YUV mode:          Rec. 709/Partial
+17:00:57.783: NV12 texture support enabled
+17:00:57.783: P010 texture support not available
+17:00:57.783: Output 'null': Tried to use obs_output_set_media on an encoded output
+17:00:57.783: ---------------------------------
+17:00:57.783: [x264 encoder: 'test_x264'] preset: veryfast
+17:00:57.783: [x264 encoder: 'test_x264'] profile: high
+17:00:57.783: [x264 encoder: 'test_x264'] settings:
+17:00:57.783: 	rate_control: CRF
+17:00:57.783: 	bitrate:      0
+17:00:57.783: 	buffer size:  0
+17:00:57.783: 	crf:          20
+17:00:57.783: 	fps_num:      30
+17:00:57.783: 	fps_den:      1
+17:00:57.783: 	width:        1280
+17:00:57.783: 	height:       720
+17:00:57.783: 	keyint:       250
+17:00:57.783: 
+17:00:57.784: ---------------------------------
+17:00:57.784: [FFmpeg aac encoder: 'test_aac'] bitrate: 32, channels: 2, channel_layout: stereo, track: 1
+17:00:57.784: 
+17:01:02.785: Output 'null': stopping
+17:01:02.785: Output 'null': Total frames output: 128
+17:01:02.785: Output 'null': Total drawn frames: 150
+17:01:02.891: ---------------------------------
+17:01:02.891: video settings reset:
+17:01:02.891: 	base resolution:   1920x1080
+17:01:02.891: 	output resolution: 852x480
+17:01:02.891: 	downscale filter:  Bicubic
+17:01:02.891: 	fps:               60/1
+17:01:02.891: 	format:            NV12
+17:01:02.891: 	YUV mode:          Rec. 709/Partial
+17:01:02.891: NV12 texture support enabled
+17:01:02.891: P010 texture support not available
+17:01:02.891: Output 'null': Tried to use obs_output_set_media on an encoded output
+17:01:02.891: ---------------------------------
+17:01:02.891: [x264 encoder: 'test_x264'] preset: veryfast
+17:01:02.891: [x264 encoder: 'test_x264'] profile: high
+17:01:02.891: [x264 encoder: 'test_x264'] settings:
+17:01:02.891: 	rate_control: CRF
+17:01:02.891: 	bitrate:      0
+17:01:02.891: 	buffer size:  0
+17:01:02.891: 	crf:          20
+17:01:02.891: 	fps_num:      60
+17:01:02.891: 	fps_den:      1
+17:01:02.891: 	width:        852
+17:01:02.891: 	height:       480
+17:01:02.891: 	keyint:       250
+17:01:02.891: 
+17:01:02.892: ---------------------------------
+17:01:02.892: [FFmpeg aac encoder: 'test_aac'] bitrate: 32, channels: 2, channel_layout: stereo, track: 1
+17:01:02.892: 
+17:01:05.083: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064e9b80 but 0x0 is focused
+17:01:05.083: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064e9b80 but 0x0 is focused
+17:01:07.893: Output 'null': stopping
+17:01:07.895: Output 'null': Total frames output: 279
+17:01:07.895: Output 'null': Total drawn frames: 300
+17:01:07.913: ---------------------------------
+17:01:07.913: video settings reset:
+17:01:07.913: 	base resolution:   1920x1080
+17:01:07.913: 	output resolution: 1280x720
+17:01:07.913: 	downscale filter:  Bicubic
+17:01:07.913: 	fps:               30/1
+17:01:07.913: 	format:            NV12
+17:01:07.913: 	YUV mode:          Rec. 709/Partial
+17:01:07.913: NV12 texture support enabled
+17:01:07.913: P010 texture support not available
+17:01:07.936: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+17:01:07.936: Deduplication logic is being applied to all monitored sources.
+17:05:01.514: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064e9b80 but 0x0 is focused
+17:05:01.515: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064e9b80 but 0x0 is focused
+17:05:03.428: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064e9b80 but 0x0 is focused
+17:05:03.684: ---------------------------------
+17:05:03.684: video settings reset:
+17:05:03.684: 	base resolution:   1920x1080
+17:05:03.684: 	output resolution: 1280x720
+17:05:03.684: 	downscale filter:  Bicubic
+17:05:03.684: 	fps:               60/1
+17:05:03.684: 	format:            NV12
+17:05:03.684: 	YUV mode:          Rec. 709/Partial
+17:05:03.685: NV12 texture support enabled
+17:05:03.685: P010 texture support not available
+17:05:03.686: 
+17:05:03.686: ==== Auto-config wizard testing stopping ========
+
+17:05:03.697: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f005a7faf0 but 0x0 is focused
+17:05:03.697: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f005a7faf0 but 0x0 is focused
+17:05:08.783: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f005a7faf0 but 0x0 is focused
+17:05:08.783: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f005a7faf0 but 0x0 is focused
+17:05:09.933: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064c13e0 but 0x0 is focused
+17:05:09.933: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064c13e0 but 0x0 is focused
+17:05:09.978: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f005a7faf0 but 0x0 is focused
+17:05:09.978: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f005a7faf0 but 0x0 is focused
+17:05:10.106: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064c13e0 but 0x0 is focused
+17:05:10.106: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064c13e0 but 0x0 is focused
+17:05:12.446: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0064c13e0 but 0x0 is focused
+17:05:12.543: PipeWire initialized
+17:05:12.545: User added source 'Screen Capture (PipeWire)' (pipewire-screen-capture-source) to scene 'Scene'
+17:05:12.563: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f005a7faf0 but 0x0 is focused
+17:05:12.563: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f005a7faf0 but 0x0 is focused
+17:05:12.563: [pipewire] Screencast session created
+17:05:12.567: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0065165b0 but 0x0 is focused
+17:05:12.567: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0065165b0 but 0x0 is focused
+17:05:12.669: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f006431a50 but 0x0 is focused
+17:05:15.430: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0065165b0 but 0x0 is focused
+17:05:15.430: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0065165b0 but 0x0 is focused
+17:05:15.821: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0065165b0 but 0x0 is focused
+17:05:15.821: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0065165b0 but 0x0 is focused
+17:05:15.826: [pipewire] Asking for monitor and window
+17:05:15.833: [pipewire] source selected, setting up screencast
+17:05:15.845: [pipewire] Server version: 1.6.11
+17:05:15.845: [pipewire] Library version: 1.6.11
+17:05:15.845: [pipewire] Header version: 1.6.10
+17:05:15.845: [pipewire] Created stream 0x55f006458240
+17:05:15.845: [pipewire] Stream 0x55f006458240 state: "connecting" (error: none)
+17:05:15.845: [pipewire] Playing stream 0x55f006458240
+17:05:15.846: [pipewire] Stream 0x55f006458240 state: "paused" (error: none)
+17:05:15.874: [pipewire] Negotiated format:
+17:05:15.874: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+17:05:15.874: [pipewire]     Modifier: 0x0
+17:05:15.874: [pipewire]     Size: 1920x1080
+17:05:15.874: [pipewire]     Framerate: 0/1
+17:05:15.874: [pipewire] Negotiated format:
+17:05:15.874: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+17:05:15.874: [pipewire]     Modifier: 0x300000000cdb014
+17:05:15.874: [pipewire]     Size: 1920x1080
+17:05:15.874: [pipewire]     Framerate: 0/1
+17:05:15.875: [pipewire] Stream 0x55f006458240 state: "streaming" (error: none)
+17:05:15.924: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0065165b0 but 0x0 is focused
+17:05:18.345: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f0065165b0 but 0x0 is focused
+17:05:18.453: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f005a7faf0 but 0x0 is focused
+17:05:18.454: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f005a7faf0 but 0x0 is focused
+17:05:22.624: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f00942c5b0 but 0x0 is focused
+17:05:22.624: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f00942c5b0 but 0x0 is focused
+17:05:26.303: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f00942c5b0 but 0x0 is focused
+17:05:34.508: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f00942c5b0 but 0x0 is focused
+17:05:34.657: Settings changed (outputs)
+17:05:34.657: ------------------------------------------------
+17:05:34.657: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f00942c5b0 but 0x0 is focused
+17:05:36.804: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f00942c5b0 but 0x0 is focused
+17:05:37.750: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f005a7faf0 but 0x0 is focused
+17:05:37.750: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f005a7faf0 but 0x0 is focused
+17:05:42.810: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f005a7faf0 but 0x0 is focused
+17:05:42.810: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x55f005a7faf0 but 0x0 is focused
+17:05:44.172: ==== Shutting down ==================================================
+17:05:44.216: pulse-input: Stopped recording from 'alsa_output.pci-0000_00_1f.3.analog-stereo.monitor'
+17:05:44.216: pulse-input: Got 12106 packets with 14527200 frames
+17:05:44.216: Deduplication logic stopped.
+17:05:44.218: pulse-input: Stopped recording from 'alsa_input.usb-Logitech_Yeti_Orb_2503GV5026H8-00.mono-fallback'
+17:05:44.218: pulse-input: Got 12106 packets with 14527200 frames
+17:05:44.221: [pipewire] Stream 0x55f006458240 state: "paused" (error: none)
+17:05:44.221: [pipewire] Stream 0x55f006458240 state: "unconnected" (error: none)
+17:05:44.291: All scene data cleared
+17:05:44.292: ------------------------------------------------
+17:05:44.305: Crash sentinel location '/home/kotenko/.config/obs-studio/.sentinel' does not exist
+17:05:44.309: Tried to call obs_frontend_remove_event_callback with no callbacks!
+17:05:44.352: [obs-websocket] [obs_module_unload] Shutting down...
+17:05:44.352: Tried to call obs_frontend_remove_event_callback with no callbacks!
+17:05:44.352: [obs-websocket] [obs_module_unload] Finished shutting down.
+17:05:44.352: Tried to call obs_frontend_is_safe_mode_enabled with no callbacks!
+17:05:44.361: [Scripting] Total detached callbacks: 0
+17:05:44.362: Freeing OBS context data
+17:05:44.369: Crash sentinel location '/home/kotenko/.config/obs-studio/.sentinel' does not exist
+17:05:44.374: == Profiler Results =============================
+17:05:44.375: run_program_init: 767.513 ms
+17:05:44.375:  ┣OBSApp::AppInit: 18.245 ms
+17:05:44.375:  ┃ ┗OBSApp::InitLocale: 0.669 ms
+17:05:44.375:  ┗OBSApp::OBSInit: 725.623 ms
+17:05:44.375:    ┣obs_startup: 1.462 ms
+17:05:44.375:    ┗OBSBasic::OBSInit: 686.621 ms
+17:05:44.375:      ┣OBSBasic::InitBasicConfig: 0.579 ms
+17:05:44.375:      ┣OBSBasic::ResetAudio: 0.216 ms
+17:05:44.375:      ┣OBSBasic::ResetVideo: 206.506 ms
+17:05:44.375:      ┃ ┗obs_init_graphics: 205.918 ms
+17:05:44.375:      ┃   ┗shader compilation: 129.26 ms
+17:05:44.375:      ┣OBSBasic::InitOBSCallbacks: 0.002 ms
+17:05:44.375:      ┣OBSBasic::InitHotkeys: 0.016 ms
+17:05:44.375:      ┣obs_init_module(decklink.so): 0.061 ms
+17:05:44.375:      ┣obs_init_module(decklink-captions.so): 0 ms
+17:05:44.375:      ┣obs_init_module(decklink-output-ui.so): 0 ms
+17:05:44.375:      ┣obs_init_module(frontend-tools.so): 127.974 ms
+17:05:44.375:      ┣obs_init_module(image-source.so): 0.006 ms
+17:05:44.375:      ┣obs_init_module(linux-alsa.so): 0.002 ms
+17:05:44.375:      ┣obs_init_module(linux-capture.so): 0 ms
+17:05:44.375:      ┣obs_init_module(linux-jack.so): 0.002 ms
+17:05:44.375:      ┣obs_init_module(linux-pipewire.so): 4.866 ms
+17:05:44.375:      ┣obs_init_module(linux-pulseaudio.so): 0.003 ms
+17:05:44.375:      ┣obs_init_module(linux-v4l2.so): 2.905 ms
+17:05:44.375:      ┣obs_init_module(obs-browser.so): 0.192 ms
+17:05:44.375:      ┣obs_init_module(obs-ffmpeg.so): 0.508 ms
+17:05:44.375:      ┣obs_init_module(obs-filters.so): 0.015 ms
+17:05:44.375:      ┣obs_init_module(obs-libfdk.so): 0.001 ms
+17:05:44.375:      ┣obs_init_module(obs-nvenc.so): 115.927 ms
+17:05:44.375:      ┃ ┗nvenc_check: 115.916 ms
+17:05:44.375:      ┣obs_init_module(obs-outputs.so): 0.004 ms
+17:05:44.375:      ┣obs_init_module(obs-qsv11.so): 0.999 ms
+17:05:44.375:      ┣obs_init_module(obs-transitions.so): 0.005 ms
+17:05:44.375:      ┣obs_init_module(obs-vst.so): 0.002 ms
+17:05:44.375:      ┣obs_init_module(obs-webrtc.so): 0.002 ms
+17:05:44.375:      ┣obs_init_module(obs-websocket.so): 6.344 ms
+17:05:44.375:      ┣obs_init_module(obs-x264.so): 0.001 ms
+17:05:44.375:      ┣obs_init_module(rtmp-services.so): 0.102 ms
+17:05:44.375:      ┣obs_init_module(text-freetype2.so): 0.024 ms
+17:05:44.375:      ┣OBSBasic::InitService: 1.053 ms
+17:05:44.375:      ┣OBSBasic::ResetOutputs: 0.084 ms
+17:05:44.375:      ┣OBSBasic::CreateHotkeys: 0.027 ms
+17:05:44.375:      ┣OBSBasic::InitPrimitives: 0.151 ms
+17:05:44.375:      ┗OBSBasic::Load: 53.294 ms
+17:05:44.375: obs_hotkey_thread(25 ms): min=0 ms, median=0 ms, max=0.125 ms, 99th percentile=0.001 ms, 100% below 25 ms
+17:05:44.375: audio_thread(Audio): min=0.008 ms, median=0.037 ms, max=7.865 ms, 99th percentile=0.183 ms
+17:05:44.375:  ┗receive_audio: min=0.002 ms, median=0.074 ms, max=3.145 ms, 99th percentile=0.311 ms, 0.0669291 calls per parent call
+17:05:44.375:    ┣buffer_audio: min=0.001 ms, median=0.001 ms, max=0.031 ms, 99th percentile=0.004 ms
+17:05:44.375:    ┗do_encode: min=0.012 ms, median=0.071 ms, max=3.142 ms, 99th percentile=0.294 ms
+17:05:44.375:      ┣encode(test_aac): min=0.012 ms, median=0.068 ms, max=3.139 ms, 99th percentile=0.288 ms
+17:05:44.375:      ┗send_packet: min=0.001 ms, median=0.002 ms, max=0.041 ms, 99th percentile=0.004 ms
+17:05:44.375: obs_graphics_thread(33.3333 ms): min=0.262 ms, median=0.794 ms, max=33.237 ms, 99th percentile=11.792 ms, 100% below 33.333 ms
+17:05:44.375:  ┣tick_sources: min=0 ms, median=0.008 ms, max=8.477 ms, 99th percentile=0.083 ms
+17:05:44.375:  ┣output_frame: min=0.085 ms, median=0.142 ms, max=4.559 ms, 99th percentile=1.357 ms
+17:05:44.375:  ┃ ┗gs_context(video->graphics): min=0.084 ms, median=0.142 ms, max=4.559 ms, 99th percentile=1.357 ms
+17:05:44.375:  ┃   ┣render_video: min=0.043 ms, median=0.072 ms, max=3.697 ms, 99th percentile=0.281 ms
+17:05:44.375:  ┃   ┃ ┗render_main_texture: min=0.036 ms, median=0.061 ms, max=3.678 ms, 99th percentile=0.271 ms
+17:05:44.375:  ┃   ┗gs_flush: min=0.006 ms, median=0.01 ms, max=0.789 ms, 99th percentile=0.491 ms
+17:05:44.375:  ┗render_displays: min=0.027 ms, median=0.475 ms, max=32.949 ms, 99th percentile=3.108 ms
+17:05:44.375: obs_graphics_thread(33.3333 ms): min=0.635 ms, median=3.403 ms, max=14.83 ms, 99th percentile=9.876 ms, 100% below 33.333 ms
+17:05:44.375:  ┣tick_sources: min=0.005 ms, median=0.007 ms, max=3.243 ms, 99th percentile=1.853 ms
+17:05:44.375:  ┣output_frame: min=0.126 ms, median=0.773 ms, max=9.277 ms, 99th percentile=5.848 ms
+17:05:44.375:  ┃ ┣gs_context(video->graphics): min=0.126 ms, median=0.24 ms, max=9.274 ms, 99th percentile=5.845 ms
+17:05:44.375:  ┃ ┃ ┣render_video: min=0.082 ms, median=0.181 ms, max=9.207 ms, 99th percentile=5.713 ms
+17:05:44.375:  ┃ ┃ ┃ ┣render_main_texture: min=0.066 ms, median=0.074 ms, max=5.688 ms, 99th percentile=2.532 ms
+17:05:44.375:  ┃ ┃ ┃ ┣render_convert_texture: min=0.049 ms, median=0.054 ms, max=8.136 ms, 99th percentile=1.691 ms
+17:05:44.375:  ┃ ┃ ┃ ┗stage_output_texture: min=0.025 ms, median=0.028 ms, max=0.979 ms, 99th percentile=0.881 ms
+17:05:44.375:  ┃ ┃ ┣gs_flush: min=0.003 ms, median=0.003 ms, max=0.056 ms, 99th percentile=0.014 ms
+17:05:44.375:  ┃ ┃ ┗download_frame: min=0 ms, median=0.003 ms, max=0.01 ms, 99th percentile=0.009 ms
+17:05:44.375:  ┃ ┗output_video_data: min=0 ms, median=0.481 ms, max=3.278 ms, 99th percentile=3.259 ms
+17:05:44.375:  ┗render_displays: min=0.339 ms, median=1.516 ms, max=7.192 ms, 99th percentile=6.993 ms
+17:05:44.375: video_thread(video): min=0 ms, median=28.302 ms, max=163.415 ms, 99th percentile=147.672 ms
+17:05:44.375:  ┗receive_video: min=1.424 ms, median=27.686 ms, max=140.929 ms, 99th percentile=95.544 ms, 1.06716 calls per parent call
+17:05:44.375:    ┗do_encode: min=1.424 ms, median=27.686 ms, max=140.928 ms, 99th percentile=95.543 ms
+17:05:44.375:      ┣encode(test_x264): min=1.419 ms, median=27.64 ms, max=140.882 ms, 99th percentile=95.484 ms
+17:05:44.375:      ┗send_packet: min=0.002 ms, median=0.043 ms, max=6.035 ms, 99th percentile=1.944 ms, 0.846154 calls per parent call
+17:05:44.375: obs_graphics_thread(16.6667 ms): min=0.864 ms, median=2.675 ms, max=15.834 ms, 99th percentile=8.266 ms, 100% below 16.667 ms
+17:05:44.375:  ┣tick_sources: min=0.005 ms, median=0.007 ms, max=1.087 ms, 99th percentile=0.525 ms
+17:05:44.375:  ┣output_frame: min=0.131 ms, median=0.437 ms, max=14.673 ms, 99th percentile=3.554 ms
+17:05:44.375:  ┃ ┣gs_context(video->graphics): min=0.13 ms, median=0.241 ms, max=14.672 ms, 99th percentile=1.856 ms
+17:05:44.375:  ┃ ┃ ┣render_video: min=0.086 ms, median=0.19 ms, max=14.596 ms, 99th percentile=1.484 ms
+17:05:44.375:  ┃ ┃ ┃ ┣render_main_texture: min=0.059 ms, median=0.07 ms, max=1.357 ms, 99th percentile=0.735 ms
+17:05:44.375:  ┃ ┃ ┃ ┣render_output_texture: min=0.031 ms, median=0.034 ms, max=13.504 ms, 99th percentile=0.662 ms
+17:05:44.375:  ┃ ┃ ┃ ┣render_convert_texture: min=0.043 ms, median=0.046 ms, max=1.178 ms, 99th percentile=0.616 ms
+17:05:44.375:  ┃ ┃ ┃ ┗stage_output_texture: min=0.025 ms, median=0.028 ms, max=1.615 ms, 99th percentile=0.955 ms
+17:05:44.375:  ┃ ┃ ┣gs_flush: min=0.003 ms, median=0.003 ms, max=0.022 ms, 99th percentile=0.013 ms
+17:05:44.375:  ┃ ┃ ┗download_frame: min=0 ms, median=0.003 ms, max=0.033 ms, 99th percentile=0.015 ms
+17:05:44.375:  ┃ ┗output_video_data: min=0.115 ms, median=0.176 ms, max=3.842 ms, 99th percentile=3.045 ms
+17:05:44.375:  ┗render_displays: min=0.367 ms, median=1.78 ms, max=6.761 ms, 99th percentile=5.67 ms
+17:05:44.375: video_thread(video): min=0.574 ms, median=2.417 ms, max=58.3 ms, 99th percentile=27.925 ms
+17:05:44.375:  ┗receive_video: min=0.573 ms, median=2.379 ms, max=58.087 ms, 99th percentile=27.924 ms
+17:05:44.375:    ┗do_encode: min=0.572 ms, median=2.379 ms, max=58.085 ms, 99th percentile=27.923 ms
+17:05:44.375:      ┣encode(test_x264): min=0.552 ms, median=2.32 ms, max=58.083 ms, 99th percentile=27.922 ms
+17:05:44.375:      ┗send_packet: min=0.014 ms, median=0.019 ms, max=1.59 ms, 99th percentile=0.06 ms, 0.93311 calls per parent call
+17:05:44.375: obs_graphics_thread(33.3333 ms): min=0.855 ms, median=1.169 ms, max=10.955 ms, 99th percentile=8.862 ms, 100% below 33.333 ms
+17:05:44.375:  ┣tick_sources: min=0.005 ms, median=0.006 ms, max=0.046 ms, 99th percentile=0.04 ms
+17:05:44.375:  ┣output_frame: min=0.137 ms, median=0.388 ms, max=4.058 ms, 99th percentile=3.134 ms
+17:05:44.375:  ┃ ┣gs_context(video->graphics): min=0.136 ms, median=0.243 ms, max=2.715 ms, 99th percentile=2.442 ms
+17:05:44.375:  ┃ ┃ ┣render_video: min=0.087 ms, median=0.198 ms, max=2.35 ms, 99th percentile=2.279 ms
+17:05:44.375:  ┃ ┃ ┃ ┣render_main_texture: min=0.051 ms, median=0.076 ms, max=1.767 ms, 99th percentile=0.855 ms
+17:05:44.375:  ┃ ┃ ┃ ┣render_output_texture: min=0.03 ms, median=0.034 ms, max=0.544 ms, 99th percentile=0.359 ms
+17:05:44.375:  ┃ ┃ ┃ ┣render_convert_texture: min=0.041 ms, median=0.045 ms, max=0.474 ms, 99th percentile=0.296 ms
+17:05:44.375:  ┃ ┃ ┃ ┗stage_output_texture: min=0.024 ms, median=0.027 ms, max=2.189 ms, 99th percentile=1.209 ms
+17:05:44.375:  ┃ ┃ ┣gs_flush: min=0.003 ms, median=0.003 ms, max=0.037 ms, 99th percentile=0.021 ms
+17:05:44.375:  ┃ ┃ ┗download_frame: min=0 ms, median=0.003 ms, max=0.01 ms, 99th percentile=0.01 ms
+17:05:44.375:  ┃ ┗output_video_data: min=0.112 ms, median=0.136 ms, max=2.69 ms, 99th percentile=2.488 ms
+17:05:44.375:  ┗render_displays: min=0.367 ms, median=0.573 ms, max=8.354 ms, 99th percentile=5.92 ms
+17:05:44.375: video_thread(video): min=0.57 ms, median=1.49 ms, max=10.366 ms, 99th percentile=7.939 ms
+17:05:44.375:  ┗receive_video: min=0.569 ms, median=1.379 ms, max=10.364 ms, 99th percentile=7.923 ms
+17:05:44.375:    ┗do_encode: min=0.569 ms, median=1.378 ms, max=10.361 ms, 99th percentile=7.92 ms
+17:05:44.375:      ┣encode(test_x264): min=0.545 ms, median=1.377 ms, max=10.358 ms, 99th percentile=7.918 ms
+17:05:44.375:      ┗send_packet: min=0.018 ms, median=0.022 ms, max=0.287 ms, 99th percentile=0.074 ms, 0.865772 calls per parent call
+17:05:44.375: obs_graphics_thread(16.6667 ms): min=0.778 ms, median=1.477 ms, max=13.704 ms, 99th percentile=8.165 ms, 100% below 16.667 ms
+17:05:44.375:  ┣tick_sources: min=0.005 ms, median=0.007 ms, max=0.279 ms, 99th percentile=0.044 ms
+17:05:44.375:  ┣output_frame: min=0.252 ms, median=0.316 ms, max=7.227 ms, 99th percentile=2.616 ms
+17:05:44.375:  ┃ ┣gs_context(video->graphics): min=0.192 ms, median=0.244 ms, max=7.226 ms, 99th percentile=1.593 ms
+17:05:44.375:  ┃ ┃ ┣render_video: min=0.152 ms, median=0.192 ms, max=7.141 ms, 99th percentile=0.794 ms
+17:05:44.375:  ┃ ┃ ┃ ┣render_main_texture: min=0.047 ms, median=0.074 ms, max=0.783 ms, 99th percentile=0.34 ms
+17:05:44.375:  ┃ ┃ ┃ ┣render_output_texture: min=0.029 ms, median=0.033 ms, max=6.453 ms, 99th percentile=0.127 ms
+17:05:44.375:  ┃ ┃ ┃ ┣render_convert_texture: min=0.042 ms, median=0.046 ms, max=0.576 ms, 99th percentile=0.204 ms
+17:05:44.375:  ┃ ┃ ┃ ┗stage_output_texture: min=0.021 ms, median=0.027 ms, max=2.06 ms, 99th percentile=0.315 ms
+17:05:44.375:  ┃ ┃ ┣gs_flush: min=0.003 ms, median=0.003 ms, max=1.343 ms, 99th percentile=0.019 ms
+17:05:44.375:  ┃ ┃ ┗download_frame: min=0 ms, median=0.003 ms, max=0.01 ms, 99th percentile=0.009 ms
+17:05:44.375:  ┃ ┗output_video_data: min=0.052 ms, median=0.066 ms, max=2.687 ms, 99th percentile=1.758 ms
+17:05:44.375:  ┗render_displays: min=0.356 ms, median=0.898 ms, max=8.287 ms, 99th percentile=6.143 ms
+17:05:44.375: video_thread(video): min=0.253 ms, median=0.517 ms, max=17.935 ms, 99th percentile=9.735 ms
+17:05:44.375:  ┗receive_video: min=0.252 ms, median=0.51 ms, max=17.934 ms, 99th percentile=9.734 ms
+17:05:44.375:    ┗do_encode: min=0.251 ms, median=0.509 ms, max=17.933 ms, 99th percentile=9.734 ms
+17:05:44.375:      ┣encode(test_x264): min=0.25 ms, median=0.496 ms, max=17.924 ms, 99th percentile=9.725 ms
+17:05:44.375:      ┗send_packet: min=0.005 ms, median=0.007 ms, max=0.536 ms, 99th percentile=0.14 ms, 0.936455 calls per parent call
+17:05:44.375: obs_graphics_thread(33.3333 ms): min=0.482 ms, median=0.894 ms, max=23.697 ms, 99th percentile=3.659 ms, 100% below 33.333 ms
+17:05:44.375:  ┣tick_sources: min=0.005 ms, median=0.007 ms, max=4.057 ms, 99th percentile=0.052 ms
+17:05:44.375:  ┣output_frame: min=0.069 ms, median=0.14 ms, max=3.866 ms, 99th percentile=0.673 ms
+17:05:44.375:  ┃ ┗gs_context(video->graphics): min=0.069 ms, median=0.139 ms, max=3.866 ms, 99th percentile=0.673 ms
+17:05:44.375:  ┃   ┣render_video: min=0.037 ms, median=0.072 ms, max=2.403 ms, 99th percentile=0.303 ms
+17:05:44.375:  ┃   ┃ ┗render_main_texture: min=0.03 ms, median=0.061 ms, max=2.377 ms, 99th percentile=0.259 ms
+17:05:44.375:  ┃   ┗gs_flush: min=0.006 ms, median=0.01 ms, max=1.892 ms, 99th percentile=0.054 ms
+17:05:44.375:  ┗render_displays: min=0.302 ms, median=0.559 ms, max=5.199 ms, 99th percentile=2.773 ms
+17:05:44.375: obs_graphics_thread(16.6667 ms): min=0.444 ms, median=0.895 ms, max=33.869 ms, 99th percentile=4.441 ms, 99.8359% below 16.667 ms
+17:05:44.375:  ┣tick_sources: min=0.002 ms, median=0.007 ms, max=22.935 ms, 99th percentile=0.058 ms
+17:05:44.375:  ┣output_frame: min=0.071 ms, median=0.25 ms, max=4.225 ms, 99th percentile=1.075 ms
+17:05:44.375:  ┃ ┗gs_context(video->graphics): min=0.071 ms, median=0.25 ms, max=4.224 ms, 99th percentile=1.074 ms
+17:05:44.375:  ┃   ┣render_video: min=0.035 ms, median=0.207 ms, max=3.012 ms, 99th percentile=0.788 ms
+17:05:44.375:  ┃   ┃ ┗render_main_texture: min=0.03 ms, median=0.197 ms, max=2.974 ms, 99th percentile=0.75 ms
+17:05:44.375:  ┃   ┗gs_flush: min=0.006 ms, median=0.007 ms, max=3.488 ms, 99th percentile=0.044 ms
+17:05:44.375:  ┗render_displays: min=0.071 ms, median=0.491 ms, max=6.321 ms, 99th percentile=3.447 ms
+17:05:44.375: OBSBasic::ResetVideo: 13.283 ms
+17:05:44.375: OBSBasic::ResetOutputs: min=0.083 ms, median=0 ms, max=1.402 ms, 99th percentile=1.402 ms
+17:05:44.375: OBSBasicSettings::LoadThemeList: 0.027 ms
+17:05:44.375: =================================================
+17:05:44.375: == Profiler Time Between Calls ==================
+17:05:44.375: obs_hotkey_thread(25 ms): min=25.009 ms, median=25.073 ms, max=30.258 ms, 96.3901% within ±2% of 25 ms (0% lower, 3.60987% higher)
+17:05:44.375: obs_graphics_thread(33.3333 ms): min=32.411 ms, median=33.334 ms, max=34.235 ms, 98.4293% within ±2% of 33.333 ms (0.52356% lower, 1.04712% higher)
+17:05:44.375: obs_graphics_thread(33.3333 ms): min=29.005 ms, median=33.334 ms, max=37.659 ms, 47.0968% within ±2% of 33.333 ms (23.871% lower, 29.0323% higher)
+17:05:44.375: obs_graphics_thread(16.6667 ms): min=14.232 ms, median=16.667 ms, max=19.605 ms, 59.6026% within ±2% of 16.667 ms (20.1987% lower, 20.1987% higher)
+17:05:44.375: obs_graphics_thread(33.3333 ms): min=29.685 ms, median=33.334 ms, max=38.203 ms, 94.7368% within ±2% of 33.333 ms (2.63158% lower, 2.63158% higher)
+17:05:44.375: obs_graphics_thread(16.6667 ms): min=13.318 ms, median=16.667 ms, max=20.097 ms, 81.6667% within ±2% of 16.667 ms (9% lower, 9.33333% higher)
+17:05:44.375: obs_graphics_thread(33.3333 ms): min=28.921 ms, median=33.333 ms, max=38.581 ms, 95.5741% within ±2% of 33.333 ms (2.19174% lower, 2.23416% higher)
+17:05:44.376: obs_graphics_thread(16.6667 ms): min=8.904 ms, median=16.667 ms, max=33.895 ms, 95.197% within ±2% of 16.667 ms (2.422% lower, 2.38095% higher)
+17:05:44.376: =================================================
+17:05:44.403: Number of memory leaks: 0
