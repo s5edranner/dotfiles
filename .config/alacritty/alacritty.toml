@@ -1,0 +1,8 @@
+[general]
+import = ["~/.config/alacritty/themes/noctalia.toml"]
+
+[font]
+size = 15
+[window.padding]
+x = 5
+y = 5
